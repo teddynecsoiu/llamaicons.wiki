@@ -13,5 +13,5 @@ Always start with the li_grid_24.svg file when designing a new icon. The followi
 
 #### Questions?
 If you have any other questions, refer to the [[FAQs]] page, chances are, I answered already there. 
-If if you find any errors or information missing in this wiki, please feel free to edit.
+If you find any errors or information missing in this wiki, please feel free to edit.
 
