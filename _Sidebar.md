@@ -1,4 +1,4 @@
-[[[https://rawgit.com/teddynecsoiu/llamaicons/master/llamaicons-logo.svg|alt="D3js Logo"|height=55px|width=230px]]](https://d3js.org)
+[[[https://rawgit.com/teddynecsoiu/llamaicons/master/llamaicons-logo.svg|alt="llamaicons Logo"]]](https://github.com/teddynecsoiu/llamaicons)
 
 - [[Home]] 
 - [[Getting Started]] 
